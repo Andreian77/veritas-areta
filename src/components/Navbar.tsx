@@ -37,9 +37,6 @@ export function Navbar({
           className="flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0A36F7]"
         >
           <BrandMark size="sm" variant="dark" />
-          <span className="font-semibold tracking-[0.12em] text-sm uppercase text-[#0B1220]">
-            Veritas &amp; Arete
-          </span>
         </a>
 
         {/* Zone 2: 5 Single-Line Navigation Links */}

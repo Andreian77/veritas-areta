@@ -27,16 +27,11 @@ export function Footer({
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-14 border-b border-white/10">
           {/* Col 1: Brand Summary & Physical Address */}
           <div className="md:col-span-5 pr-4">
-            <div className="flex items-center gap-4 mb-5">
+            <div className="mb-5">
               <BrandMark size="md" variant="light" />
-              <div>
-                <p className="text-sm font-semibold tracking-[0.14em] uppercase text-white">
-                  Veritas &amp; Arete
-                </p>
-                <p className="text-[10px] tracking-[0.16em] uppercase text-slate-400">
-                  Legal · Fiscal · Contable
-                </p>
-              </div>
+              <p className="mt-2.5 text-[10px] tracking-[0.16em] uppercase text-slate-400">
+                Legal · Fiscal · Contable
+              </p>
             </div>
 
             <p className="text-xs leading-[1.75] text-slate-400 max-w-sm mb-5">

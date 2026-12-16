@@ -909,20 +909,47 @@ document.getElementById("contact-form").addEventListener("submit", (e) => {
 
   if (Object.values(errors).some(Boolean)) return;
 
-  const folio = `VA-DIAG-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+  const description = document.getElementById("description").value.trim();
+  const rawPhone = document.getElementById("phone").value.trim();
+
+  const subject = `Solicitud de diagnóstico — ${company}`;
+  const body = [
+    "Solicitud de diagnóstico / consulta confidencial",
+    "",
+    `Nombre completo: ${fullName}`,
+    `Empresa o razón social: ${company}`,
+    `Correo electrónico: ${email}`,
+    `Teléfono directo: ${rawPhone}`,
+    `Área de asesoría requerida: ${area}`,
+    "",
+    "Descripción de la consulta:",
+    description || "(Sin descripción)",
+  ].join("\r\n");
+
+  const mailtoHref =
+    `mailto:jortiz@veritasarete.com` +
+    `?subject=${encodeURIComponent(subject)}` +
+    `&body=${encodeURIComponent(body)}`;
+
+  const esc = (t) =>
+    String(t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
   e.target.hidden = true;
   const successEl = document.getElementById("form-success");
   successEl.hidden = false;
   successEl.innerHTML = `
-    <p class="kicker kicker-cobalt" style="margin-bottom:8px;">Solicitud Registrada bajo Secreto Profesional</p>
-    <h4 class="card-title">Canalización Confirmada</h4>
+    <p class="kicker kicker-cobalt" style="margin-bottom:8px;">Un paso más</p>
+    <h4 class="card-title">Revise y envíe el correo</h4>
     <p class="info-sub" style="font-size:14px;line-height:1.65;margin:10px 0 18px;">
-      Estimado(a) <strong>${fullName}</strong>, su solicitud para <strong>${company}</strong>
-      fue asignada al área de <strong>${area}</strong>. Un socio titular se comunicará al correo
-      <strong>${email}</strong>. Folio: <strong>${folio}</strong>.
+      Estimado(a) <strong>${esc(fullName)}</strong>, abrimos su aplicación de correo con los datos de
+      <strong>${esc(company)}</strong> ya capturados. <strong>Su solicitud se envía cuando presione
+      “Enviar” en su correo.</strong> Si no se abrió, haga clic en el botón o escríbanos a
+      <strong>jortiz@veritasarete.com</strong>.
     </p>
-    <button type="button" class="btn btn-outline" id="new-inquiry-btn">Enviar Nueva Consulta</button>
+    <a class="btn btn-primary" href="${mailtoHref}" style="margin-right:10px;">Abrir mi correo</a>
+    <button type="button" class="btn btn-outline" id="new-inquiry-btn">Volver al formulario</button>
   `;
+  window.location.href = mailtoHref;
   document.getElementById("new-inquiry-btn").addEventListener("click", () => {
     e.target.reset();
     e.target.hidden = false;
