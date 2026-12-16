@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veritas &amp; Arete — Firma Legal, Fiscal y Contable</title>
+    <meta
+      name="description"
+      content="Firma de asesoría legal corporativa, contabilidad, estrategia fiscal, auditoría y gestión regulatoria en México."
+    />
+    <meta property="og:title" content="Veritas &amp; Arete — Firma Legal, Fiscal y Contable" />
+    <meta
+      property="og:description"
+      content="Rigor jurídico y precisión financiera para decisiones corporativas trascendentes."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/image_4c5a9c11.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="#firma" class="brand" data-section="firma">
+          <div class="brand-logo">
+            <img
+              src="/assets/aistudio/image_4c5a9c11.png"
+              alt="Logo Veritas & Arete"
+            />
+          </div>
+          <span class="brand-name">Veritas &amp; Arete</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Navegación principal">
+          <a href="#firma" class="nav-link" data-section="firma">Firma</a>
+          <a href="#especialidades" class="nav-link" data-section="especialidades">Especialidades</a>
+          <a href="#metodologia" class="nav-link" data-section="metodologia">Metodología</a>
+          <button type="button" class="nav-link" id="btn-dictamen-nav">
+            Dictamen &amp; NIF
+          </button>
+          <a href="#contacto" class="nav-link" data-section="contacto">Contacto</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#contacto" class="btn btn-primary btn-sm desktop-only" data-section="contacto">
+            Solicitar Diagnóstico
+          </a>
+          <button
+            type="button"
+            class="mobile-toggle"
+            id="mobile-toggle"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <a href="#firma" data-section="firma">Firma</a>
+        <a href="#especialidades" data-section="especialidades">Especialidades</a>
+        <a href="#metodologia" data-section="metodologia">Metodología</a>
+        <button type="button" id="btn-dictamen-mobile">Dictamen &amp; NIF</button>
+        <a href="#contacto" data-section="contacto">Contacto</a>
+        <a href="#contacto" class="btn btn-primary btn-full" data-section="contacto">
+          Solicitar Diagnóstico
+        </a>
+      </div>
+    </header>
+
+    <!-- PANTALLA PRINCIPAL -->
+    <main id="screen-home">
+      <!-- 1. HERO EDITORIAL DE PANTALLA COMPLETA CON VIDEO DE FONDO -->
+      <section id="firma" class="video-hero" aria-label="Presentación de Veritas y Areté">
+        <img
+          src="/assets/hero-poster.jpg"
+          alt="Sala ejecutiva corporativa de Veritas y Areté"
+          class="hero-bg-media hero-bg-poster"
+        />
+
+        <!-- Configurable: cambia /assets/hero-video.mp4 por tu video local o URL externa -->
+        <video
+          id="hero-video"
+          class="hero-bg-media hero-bg-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="/assets/hero-poster.jpg"
+          aria-hidden="true"
+        >
+          <source src="/assets/hero-video.mp4" type="video/mp4" />
+        </video>
+
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <button
+          type="button"
+          id="hero-video-toggle"
+          class="video-toggle-btn"
+          aria-pressed="false"
+          aria-label="Pausar video de fondo"
+        >
+          <span id="hero-video-icon" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="6" y="4" width="4" height="16" />
+              <rect x="14" y="4" width="4" height="16" />
+            </svg>
+          </span>
+          <span id="hero-video-label">Pausar</span>
+        </button>
+
+        <div class="video-hero-content">
+          <div class="container">
+            <div class="video-hero-inner">
+              <p class="kicker-light">Veritas y Areté · Firma Legal, Fiscal y Contable</p>
+
+              <h1 class="video-hero-title">
+                Rigor jurídico y
+                <span class="italic-sky">precisión financiera</span>
+                para decisiones corporativas trascendentes.
+              </h1>
+
+              <p class="video-hero-desc">
+                Acompañamos a consejos de administración, direcciones generales y
+                empresas en crecimiento mediante soluciones integrales en derecho
+                corporativo, contabilidad, estrategia fiscal, auditoría y gestión
+                regulatoria.
+              </p>
+
+              <div class="hero-cta-group">
+                <a href="#especialidades" class="btn btn-primary" data-section="especialidades">
+                  <span>Explorar Servicios</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+                <a href="#contacto" class="btn btn-glass" data-section="contacto">
+                  Solicitar Diagnóstico
+                </a>
+              </div>
+
+              <div class="trust-strip-dark">
+                <div>
+                  <p class="meta-label-light">Protocolo</p>
+                  <p class="meta-value-light">Confidencialidad NDA</p>
+                </div>
+                <div>
+                  <p class="meta-label-light">Acreditación</p>
+                  <p class="meta-value-light">Normativa NIF &amp; SAT</p>
+                </div>
+                <div>
+                  <p class="meta-label-light">Ubicación</p>
+                  <p class="meta-value-light">Col. Florida · Álvaro Obregón</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ARQUITECTURA CORPORATIVA Y MÓDULO TÉCNICO OPERATIVO -->
+      <section class="overview-section" aria-label="Enfoque técnico e institucional">
+        <div class="container hero-grid">
+          <div>
+            <p class="kicker">Arquitectura Corporativa · Veritas y Areté</p>
+            <h2 class="overview-title">
+              Excelencia jurídica y
+              <span class="italic-accent">precisión financiera</span>
+              bajo un mismo criterio técnico.
+            </h2>
+            <p class="hero-desc">
+              Estrategia integral en derecho corporativo, contabilidad, planeación
+              tributaria y dictámenes financieros para empresas líderes en México.
+              Asesoramiento blindado con rigor técnico y confidencialidad absoluta.
+            </p>
+
+            <div class="hero-cta-group" style="margin-bottom:36px;">
+              <a href="#contacto" class="btn btn-primary" data-section="contacto">
+                <span>Solicitar Diagnóstico</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+              <a href="#especialidades" class="btn btn-outline" data-section="especialidades">
+                Conocer Servicios
+              </a>
+            </div>
+
+            <div class="trust-strip">
+              <div>
+                <p class="meta-label">Protocolo</p>
+                <p class="meta-value">Confidencialidad NDA</p>
+              </div>
+              <div>
+                <p class="meta-label">Acreditación</p>
+                <p class="meta-value">Normativa NIF &amp; SAT</p>
+              </div>
+              <div>
+                <p class="meta-label">Sede Corporativa</p>
+                <p class="meta-value">Col. Florida, Álvaro Obregón</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-card-head">
+              <div>
+                <p class="meta-label">Módulo Técnico Operativo</p>
+                <h3 class="tech-card-subtitle">Gobierno Corporativo &amp; Auditoría</h3>
+              </div>
+              <span class="mono-badge">CDMX · MEX</span>
+            </div>
+
+            <div class="segmented-tabs" role="tablist" aria-label="Módulos técnicos">
+              <button type="button" class="seg-tab active" data-module="dictamen">Dictaminación</button>
+              <button type="button" class="seg-tab" data-module="nif">Normativa NIF</button>
+              <button type="button" class="seg-tab" data-module="blindaje">Gobierno Corp.</button>
+            </div>
+
+            <div class="tech-feature-box">
+              <div class="tech-feature-top">
+                <div class="brand-logo brand-logo-lg">
+                  <img src="/assets/aistudio/image_4c5a9c11.png" alt="Emblema Veritas & Arete" />
+                </div>
+                <span class="mono-muted" id="mod-folio">Folio certificado</span>
+              </div>
+              <h4 class="tech-feature-title" id="mod-title">Dictaminación Preventiva Integral</h4>
+              <p class="tech-feature-desc" id="mod-desc">
+                Modelado de defensa constitucional y reestructuración societaria
+                con estricto apego a normas fiscales 2026.
+              </p>
+            </div>
+
+            <div class="tech-dual-grid">
+              <div class="tech-mini-card">
+                <p class="meta-label">Estándar</p>
+                <p class="mini-title" id="mod-std-title">NIF &amp; Dictamen Fiscal</p>
+                <p class="mini-desc" id="mod-std-desc">Certidumbre pericial contable</p>
+              </div>
+              <div class="tech-mini-card">
+                <p class="meta-label">Enfoque</p>
+                <p class="mini-title" id="mod-focus-title">Blindaje Contractual</p>
+                <p class="mini-desc" id="mod-focus-desc">Mitigación de riesgos patrimoniales</p>
+              </div>
+            </div>
+
+            <div class="tech-card-foot">
+              <span class="mono-muted" id="mod-register">Estructura auditable · SOC-REG-7790-VA</span>
+              <button type="button" class="link-action" id="btn-open-dictamen">Evaluar NIF</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SECCIÓN DE SERVICIOS (LISTAS DESPLEGABLES MINIMALISTAS A–F) -->
+      <section id="especialidades" class="section section-alt">
+        <div class="container">
+          <div class="section-head-row">
+            <div class="section-head">
+              <p class="kicker kicker-cobalt">Nuestros Servicios</p>
+              <h2 class="section-title">Áreas de Práctica y Especialización</h2>
+              <p class="section-desc">
+                Seleccione cada área para desplegar el alcance detallado en derecho
+                corporativo, contabilidad, fiscalidad nacional e internacional,
+                auditoría y gestión regulatoria.
+              </p>
+            </div>
+
+            <div class="accordion-controls">
+              <button type="button" class="text-control-btn" id="toggle-all-services">
+                Expandir todas
+              </button>
+            </div>
+          </div>
+
+          <div class="services-accordion" id="services-accordion"></div>
+        </div>
+      </section>
+
+      <!-- 4. BANDA DE MÉTRICAS INSTITUCIONALES -->
+      <section class="metrics-band" aria-label="Indicadores institucionales">
+        <div class="container metrics-grid">
+          <div class="metric-item"><p class="metric-val">+15 Años</p><p class="metric-lbl">Trayectoria institucional</p></div>
+          <div class="metric-item"><p class="metric-val">100%</p><p class="metric-lbl">Cumplimiento y blindaje</p></div>
+          <div class="metric-item"><p class="metric-val">360°</p><p class="metric-lbl">Asesoría interdisciplinaria</p></div>
+          <div class="metric-item"><p class="metric-val">1 : 1</p><p class="metric-lbl">Atención ejecutiva directa</p></div>
+        </div>
+      </section>
+
+      <!-- 5. METODOLOGÍA -->
+      <section id="metodologia" class="section">
+        <div class="container">
+          <div class="section-head centered">
+            <p class="kicker kicker-cobalt">Protocolo</p>
+            <h2 class="section-title">Metodología de Acompañamiento</h2>
+            <p class="section-desc">
+              Un proceso sistemático, riguroso y transparente desde el primer
+              diagnóstico hasta la defensa corporativa continua.
+            </p>
+          </div>
+
+          <div class="method-grid">
+            <button type="button" class="method-card" data-phase="01">
+              <div>
+                <span class="step-badge">01</span>
+                <h3 class="card-title">Diagnóstico Inicial &amp; Auditoría de Situación</h3>
+                <p class="card-desc">
+                  Examinamos minuciosamente los estados financieros, la estructura
+                  jurídica corporativa y la situación tributaria de su empresa para
+                  identificar contingencias inmediatas.
+                </p>
+              </div>
+              <span class="method-foot">Fase · Peritaje y radiografía</span>
+            </button>
+
+            <button type="button" class="method-card active" data-phase="02">
+              <div>
+                <span class="step-badge step-badge-cobalt">02</span>
+                <h3 class="card-title">Estructuración Legal, Contable y Fiscal</h3>
+                <p class="card-desc">
+                  Diseño de la estrategia personalizada: adecuación contractual,
+                  gobierno corporativo, planeación impositiva lícita y optimización
+                  de flujos contables verificables.
+                </p>
+              </div>
+              <span class="method-foot">Fase · Despliegue normativo</span>
+            </button>
+
+            <button type="button" class="method-card" data-phase="03">
+              <div>
+                <span class="step-badge">03</span>
+                <h3 class="card-title">Ejecución, Monitoreo y Defensa Activa</h3>
+                <p class="card-desc">
+                  Implementación coordinada con reporte mensual de estatus,
+                  seguimiento preventivo ante el SAT/autoridades y acompañamiento
+                  continuo en asambleas y dictámenes.
+                </p>
+              </div>
+              <span class="method-foot">Fase · Resguardo permanente</span>
+            </button>
+          </div>
+
+          <div class="phase-detail" id="phase-detail"></div>
+        </div>
+      </section>
+
+      <!-- 6. CONTACTO Y UBICACIÓN (SIN WHATSAPP NI EMOJIS) -->
+      <section id="contacto" class="section section-alt">
+        <div class="container contact-grid">
+          <div>
+            <p class="kicker kicker-cobalt">Contacto Directo</p>
+            <h2 class="section-title">Agende una Sesión Estratégica</h2>
+            <p class="section-desc">
+              Atención ejecutiva para directores generales, comités de auditoría y
+              accionistas. Sus datos están protegidos bajo estricto secreto profesional.
+            </p>
+
+            <div class="contact-cards">
+              <div class="info-card">
+                <span class="icon-box" aria-hidden="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                    <path d="M12 21s-6-5.686-6-11a6 6 0 1 1 12 0c0 5.314-6 11-6 11Z" />
+                    <circle cx="12" cy="10" r="2.5" />
+                  </svg>
+                </span>
+                <div>
+                  <p class="meta-label">Dirección Física</p>
+                  <p class="info-strong">
+                    Av. Insurgentes Sur 1898, Col. Florida, Álvaro Obregón (C.P. 01030)
+                  </p>
+                  <p class="info-sub">Atención corporativa presencial y remota previa cita</p>
+                </div>
+              </div>
+
+              <div class="info-card info-card-between">
+                <div class="info-left">
+                  <span class="icon-box" aria-hidden="true">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                      <rect x="3" y="5" width="18" height="14" rx="1" />
+                      <path d="m3 7 9 6 9-6" />
+                    </svg>
+                  </span>
+                  <div style="min-width:0;">
+                    <p class="meta-label">Correo Institucional</p>
+                    <a href="mailto:jortiz@veritasarete.com" class="info-strong">
+                      jortiz@veritasarete.com
+                    </a>
+                    <p class="info-sub">
+                      Respuesta prioritaria en menos de 4 horas hábiles · Lunes a Viernes de 08:30 a 19:30 hrs
+                    </p>
+                  </div>
+                </div>
+                <button type="button" class="copy-btn" id="copy-email-btn">Copiar</button>
+              </div>
+            </div>
+
+            <button type="button" class="nda-box" id="open-nda-btn">
+              <span aria-hidden="true" style="color:#475569;margin-top:2px;flex-shrink:0;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <rect x="5" y="11" width="14" height="10" rx="1" />
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                </svg>
+              </span>
+              <span>
+                Convenio de Confidencialidad y No Divulgación (NDA) disponible de
+                manera previa a la sesión de diagnóstico inicial.
+                <strong class="nda-cta">Consultar Cláusulas NDA</strong>
+              </span>
+            </button>
+          </div>
+
+          <div class="contact-form-card">
+            <div class="form-head">
+              <h3>Formulario de Contacto Confidencial</h3>
+              <p>Complete los datos corporativos para canalizarlo con el socio de práctica correspondiente.</p>
+            </div>
+
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="fullName">Nombre Completo *</label>
+                  <input id="fullName" type="text" placeholder="Lic. Roberto Morales" />
+                  <span class="field-error" id="err-fullName"></span>
+                </div>
+                <div class="field">
+                  <label for="company">Empresa o Razón Social *</label>
+                  <input id="company" type="text" placeholder="Grupo Industrial S.A. de C.V." />
+                  <span class="field-error" id="err-company"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="email">Correo Electrónico Institucional *</label>
+                  <input id="email" type="email" placeholder="direccion@empresa.com" />
+                  <span class="field-error" id="err-email"></span>
+                </div>
+                <div class="field">
+                  <label for="phone">Teléfono Directo *</label>
+                  <input id="phone" type="tel" placeholder="55 1234 5678" />
+                  <span class="field-error" id="err-phone"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="area">Área de Asesoría Requerida *</label>
+                <select id="area">
+                  <option value="">Seleccione un área de práctica estratégica</option>
+                  <option value="Derecho Corporativo y Estrategia">Derecho Corporativo y Estrategia</option>
+                  <option value="Contabilidad y Control Interno">Contabilidad y Control Interno</option>
+                  <option value="Cumplimiento y Diagnóstico Fiscal">Cumplimiento y Diagnóstico Fiscal</option>
+                  <option value="Consultoría Fiscal Avanzada y Estrategia Internacional">
+                    Consultoría Fiscal Avanzada y Estrategia Internacional
+                  </option>
+                  <option value="Auditoría y Dictámenes">Auditoría y Dictámenes</option>
+                  <option value="Gestión de Trámites Corporativos y Regulatorios">
+                    Gestión de Trámites Corporativos y Regulatorios
+                  </option>
+                </select>
+                <span class="field-error" id="err-area"></span>
+              </div>
+
+              <div class="field">
+                <label for="description">Descripción Breve de la Consulta</label>
+                <textarea
+                  id="description"
+                  rows="4"
+                  placeholder="Detalles sobre operaciones, auditorías pendientes o estructuración requerida..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Enviar Solicitud Confidencial
+              </button>
+
+              <p class="form-legal">
+                Al enviar este formulario acepta los términos de nuestro
+                <button
+                  type="button"
+                  id="open-privacy-link"
+                  style="background:none;border:none;padding:0;color:inherit;text-decoration:underline;font-size:inherit;"
+                >
+                  Aviso de Privacidad
+                </button>. Sus datos nunca serán compartidos con terceros.
+              </p>
+            </form>
+
+            <div id="form-success" class="form-success" hidden></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- PANTALLA SECUNDARIA: EVALUADOR DICTAMEN & NIF -->
+    <main id="screen-dictamen" class="dictamen-screen" hidden>
+      <div class="container">
+        <button type="button" class="back-btn" id="btn-back-home">
+          Volver a Vista General de la Firma
+        </button>
+
+        <div class="dictamen-header">
+          <p class="kicker kicker-cobalt">Dictamen &amp; Normativa NIF · Evaluador Técnico</p>
+          <h1 class="section-title">
+            Evaluación de Cumplimiento
+            <span class="italic-accent">Fiscal &amp; Financiero</span>
+          </h1>
+          <p class="section-desc">
+            Configure el perfil societario y criterios de auditoría para calcular su
+            nivel preliminar de blindaje bajo CFF y normas CINIF 2026.
+          </p>
+        </div>
+
+        <div class="entity-bar">
+          <div>
+            <p class="meta-label">Régimen Societario</p>
+            <p class="info-strong">Figura jurídica principal de la entidad evaluada</p>
+          </div>
+          <div class="entity-pills" id="entity-selector"></div>
+        </div>
+
+        <div class="dictamen-grid">
+          <div id="diagnostic-questions"></div>
+          <aside class="dictamen-summary" id="diagnostic-summary"></aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-lockup">
+              <div class="brand-logo brand-logo-md">
+                <img src="/assets/aistudio/image_4c5a9c11.png" alt="Logo Veritas & Arete" />
+              </div>
+              <div>
+                <p class="footer-brand-name">Veritas &amp; Arete</p>
+                <p class="footer-brand-sub">Legal · Fiscal · Contable</p>
+              </div>
+            </div>
+
+            <p class="footer-copy">
+              Firma especializada en resolver contingencias complejas mediante el rigor
+              jurídico, la técnica contable y el blindaje tributario de nivel corporativo.
+            </p>
+
+            <div class="footer-contact-block">
+              <div>
+                <p class="meta-label-light">Dirección Física</p>
+                <p class="footer-address">
+                  Av. Insurgentes Sur 1898, Col. Florida, Álvaro Obregón (C.P. 01030)
+                </p>
+              </div>
+              <div>
+                <p class="meta-label-light">Correo Institucional</p>
+                <a href="mailto:jortiz@veritasarete.com" class="footer-email">
+                  jortiz@veritasarete.com
+                </a>
+              </div>
+            </div>
+
+            <p class="mono-footer">Registro Colegio Fiscal · VA-2026-MX</p>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Áreas de Servicio</h4>
+            <ul class="footer-list" id="footer-areas-list"></ul>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Institucional</h4>
+            <ul class="footer-list">
+              <li><a href="#firma" data-section="firma">La Firma</a></li>
+              <li><a href="#metodologia" data-section="metodologia">Metodología</a></li>
+              <li><button type="button" id="footer-dictamen">Evaluador Dictamen &amp; NIF</button></li>
+              <li><button type="button" data-legal="offices">Ubicación y Horarios</button></li>
+              <li><a href="#contacto" data-section="contacto">Contacto Privado</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Valores</h4>
+            <p class="footer-quote">“Veritas et Areté”</p>
+            <p class="footer-copy">
+              La verdad en la precisión de los números y la virtud en la defensa de la ley.
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Veritas y Areté S.C. Todos los derechos reservados.</p>
+          <div class="footer-legal-links">
+            <button type="button" data-legal="privacy">Aviso de Privacidad</button>
+            <button type="button" data-legal="terms">Términos de Servicio</button>
+            <button type="button" data-legal="offices">Dirección</button>
+            <span class="footer-tagline">Excelencia y Verdad Jurisdiccional</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MODAL REUTILIZABLE -->
+    <div class="modal-backdrop" id="modal-backdrop" hidden>
+      <div class="modal-box" role="dialog" aria-modal="true">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Cerrar ventana">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+  </body>
+</html>
